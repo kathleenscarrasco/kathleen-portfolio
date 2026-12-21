@@ -1,5 +1,7 @@
 # Kathleen Carrasco
 
+[View my portfolio](https://kathleen-carrasco.netlify.app)
+
 My portfolio brings together software engineering, AI, product development, and computational network science projects from my time at the University of Illinois Urbana-Champaign and beyond.
 
 The site uses React, TypeScript, and Vite. It builds to static files, with no backend, API keys, or runtime services.
