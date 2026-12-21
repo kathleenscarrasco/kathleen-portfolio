@@ -15,3 +15,7 @@ Static React + TypeScript + Vite. Use Node 22.12+ and npm ci. Run npm run dev lo
 - Use focused checks for small edits and a production build at release milestones. Reuse valid results. Avoid redundant audits, repeated tests, and micro-commits.
 - Review staged files and `git diff --cached --check`. Never commit credentials, private data, unpublished assets, temporary files, or build output.
 - Commit completed, validated milestones with descriptive messages. Push validated changes only when authorized for the approved personal repository. Verify the remote and branch first. Never rewrite shared history or push employer code.
+
+## Photo review
+
+Keep originals in ignored `portfolio pics/`. Use metadata-free WebP pairs in ignored `photo-preview/` for local review only, named IMG_####-400.webp and IMG_####-800.webp (1200 for the lead portrait). Preserve 3:4 or 4:3 framing. No group shots without consent. Before publication, explicitly approve each image, move only cleared derivatives to public/photos and update the development-only image references in src/content.ts and src/main.tsx.

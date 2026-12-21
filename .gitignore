@@ -16,3 +16,7 @@ coverage/
 *.pem
 *.key
 .DS_Store
+
+# Private original photographs
+/portfolio pics/
+/photo-preview/
