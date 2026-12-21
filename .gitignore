@@ -1,0 +1,18 @@
+# Build and development output
+node_modules/
+dist/
+.vite/
+.netlify/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Local configuration and unpublished materials
+.env
+.env.*
+!.env.example
+.local-only/
+/Kathleen_Carrasco_Resume.pdf
+*.pem
+*.key
+.DS_Store
