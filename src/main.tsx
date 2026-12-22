@@ -87,9 +87,9 @@ function Photograph({photo, portrait=false}:{photo:Photo; portrait?:boolean}) {
   return <figure>
     <img src={base+'-400.webp'} srcSet={base+'-400.webp 400w, '+base+'-'+width+'.webp '+width+'w'}
       sizes={portrait?'(max-width:760px) 80vw, (max-width:1400px) 39vw, 540px':photo.landscape?'(max-width:760px) 90vw, 44vw':'(max-width:760px) 45vw, (max-width:1400px) 23vw, 330px'}
-      width={width} height={Math.round(width*(photo.square?1:photo.landscape?3/4:4/3))}
+      width={width} height={Math.round(width*(photo.heightRatio ?? (photo.landscape?3/4:4/3)))}
       loading="lazy" decoding="async" alt={photo.alt}/>
-    <figcaption>{photo.caption}</figcaption>
+    {photo.caption && <figcaption>{photo.caption}</figcaption>}
   </figure>
 }
 

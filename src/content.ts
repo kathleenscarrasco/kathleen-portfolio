@@ -89,15 +89,15 @@ export const toolkit = [
 ]
 
 // Approved publication assets in public/photos.
-export type Photo = { id: string; caption: string; alt: string; landscape?: boolean; localPreview?: boolean; square?: boolean; filename?: string }
+export type Photo = { id: string; caption?: string; alt: string; landscape?: boolean; localPreview?: boolean; heightRatio?: number; filename?: string }
 export const photos: Photo[] = [
-  {id:'7473', caption:'Just me', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
+  {id:'7473', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
   {id:'3510', caption:'Playing guitar', alt:'Playing acoustic guitar beside a window overlooking the water'},
   {id:'2754', caption:'A nature-inspired jewelry holder', alt:'A hand-built ceramic cactus with a glossy green glaze'},
   {id:'4670', caption:'Out for a run in Palo Alto!', alt:'Running along a winding paved trail through open grassland', landscape:true},
   {id:'5303', caption:'Exploring Europe through my camera', alt:'Photographing a river and the city beyond it from above', landscape:true},
+  ...(import.meta.env.DEV ? [{id:'20260725_202443_CB332D', filename:'20260725_202443_CB332D', caption:'My friends', alt:'Five friends sitting together on an outdoor sofa', localPreview:true, heightRatio:1.25}] : []),
   {id:'1691', caption:'Hiking in Taiwan', alt:'Kathleen on a shaded staircase winding through dense green woods'},
-  ...(import.meta.env.DEV ? [{id:'20260725_202443_CB332D', filename:'20260725_202443_CB332D', caption:'My friends', alt:'Five friends sitting together on an outdoor sofa', localPreview:true, square:true}] : []),
 ]
 
 export const journal: Photo[] = [
@@ -105,4 +105,10 @@ export const journal: Photo[] = [
   {id:'5248', caption:'Middle stages of my teapot', alt:'A lidded ceramic vessel with a carved wave pattern', landscape:true},
   ...(import.meta.env.DEV ? [{id:'2304', caption:'Snowboarding', alt:'Two friends posing on a snowy slope with their snowboards', localPreview:true}] : []),
   {id:'7347', caption:'Waterfall hike', alt:'Water falling over layered rock in a green ravine'},
+  ...(import.meta.env.DEV ? [
+    {id:'3060', caption:'Cooking with my family', alt:'Hands shaping and filling dough around a kitchen table', landscape:true, localPreview:true},
+    {id:'4909', caption:'Christmas shopping in Paris', alt:'Four friends standing in front of a decorated Christmas tree', localPreview:true},
+    {id:'4591', caption:"AKPsi Rush Team, Spring '26", alt:'Four recruitment team members in suits in front of a presentation screen', localPreview:true, heightRatio:1.5},
+    {id:'0163', caption:'Puerto Rico with friends', alt:'Four friends sitting on a wall outside a building in Puerto Rico', localPreview:true, heightRatio:1.125},
+  ] : []),
 ]
