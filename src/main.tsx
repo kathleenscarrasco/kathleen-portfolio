@@ -82,7 +82,7 @@ function Work() {
 }
 
 function Photograph({photo, portrait=false}:{photo:Photo; portrait?:boolean}) {
-  const base='/photo-preview/IMG_'+photo.id
+  const base='/photos/IMG_'+photo.id
   const width=photo.id==='7473'?1200:800
   return <figure>
     <img src={base+'-400.webp'} srcSet={base+'-400.webp 400w, '+base+'-'+width+'.webp '+width+'w'}

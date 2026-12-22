@@ -86,25 +86,20 @@ export const toolkit = [
   ['Product', 'Figma, user research, roadmapping, user acceptance testing'],
 ]
 
-// Preview only. Promote individual approved WebPs to public/photos before publishing.
+// Approved publication assets in public/photos.
 export type Photo = { id: string; caption: string; alt: string; landscape?: boolean }
-declare const __PHOTO_FILES__: string[]
-function available(photo: Photo) {
-  const base = 'IMG_' + photo.id
-  return __PHOTO_FILES__.includes(base+'-400.webp') && __PHOTO_FILES__.includes(base+(photo.id==='7473'?'-1200':'-800')+'.webp')
-}
-export const photos: Photo[] = (import.meta.env.DEV ? [
+export const photos: Photo[] = [
   {id:'7473', caption:'Personal style', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
   {id:'3510', caption:'Guitar by the window', alt:'Playing acoustic guitar beside a window overlooking the water'},
   {id:'2754', caption:'Glaze and clay', alt:'A hand-built ceramic cactus with a glossy green glaze'},
   {id:'4670', caption:'Long runs', alt:'Running along a winding paved trail through open grassland', landscape:true},
   {id:'5303', caption:'Through my lens', alt:'Photographing a river and the city beyond it from above', landscape:true},
   {id:'1691', caption:'Off the beaten path', alt:'Kathleen on a shaded staircase winding through dense green woods'},
-] : []).filter(available)
+]
 
-export const journal: Photo[] = (import.meta.env.DEV ? [
+export const journal: Photo[] = [
   {id:'0648', caption:'Last light', alt:'An orange horizon beyond a snow-covered path'},
   {id:'5248', caption:'In the studio', alt:'A lidded ceramic vessel with a carved wave pattern', landscape:true},
   {id:'5994', caption:'A little wind', alt:'A kite high above the turquoise sea'},
   {id:'7347', caption:'Waterfall walk', alt:'Water falling over layered rock in a green ravine'},
-] : []).filter(available)
+]
