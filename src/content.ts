@@ -18,7 +18,7 @@ export const profile = {
 
 type Project = {
   art: string; name: string; category: string; year: string; detail: string; problem: string; contribution: string
-  impact: string; tech: string[]; url?: string; repo?: string; images?: {src: string; alt: string}[]
+  impact: string; tech: string[]; url?: string; linkLabel?: string; repo?: string; images?: {src: string; alt: string}[]
 }
 
 // Add approved screenshots under public/work and reference them in images.
@@ -29,7 +29,8 @@ export const projects: Project[] = [
     contribution:'I built a private clothing library for friends. You can browse a closet, request an item, and track it through its return. I added real-time updates and conflict checks for overlapping requests.',
     impact:'Code splitting helped cut the initial JavaScript download by 9%, from 188.6 to 171.7 KB compressed. All 56 automated tests passed in that optimization round.',
     detail:'Sharing a closet meant deciding who could see each item. I used Supabase authentication and PostgreSQL row-level security to enforce access in the database. I also optimized image delivery and loaded images on demand.',
-    tech:['React','TypeScript','Supabase','PostgreSQL']
+    tech:['React','TypeScript','Supabase','PostgreSQL'],
+    url:'https://amario-private-beta-preview.netlify.app/', linkLabel:'View Amario (private beta testing)'
   },
   {
     art:'/work/photo.svg', name:'FotoFairy', category:'AI photo curation', year:'2026',

@@ -73,7 +73,7 @@ function Work() {
             <summary aria-label={'Technical notes for '+p.name}>Technical notes</summary>
             <p>{p.detail}</p>
           </details>
-          {p.url && <a href={p.url}>Visit project <Arrow/></a>}
+          {p.url && <a href={p.url}>{p.linkLabel ?? 'Visit project'} <Arrow/></a>}
           {p.repo && <a href={p.repo}>View code <Arrow/></a>}
         </div>
       </article>)}
