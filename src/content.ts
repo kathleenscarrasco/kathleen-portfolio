@@ -91,9 +91,9 @@ export const toolkit = [
 export type Photo = { id: string; caption?: string; alt: string; landscape?: boolean; heightRatio?: number; filename?: string }
 export const photos: Photo[] = [
   {id:'7473', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
-  {id:'3510', caption:'Playing guitar', alt:'Playing acoustic guitar beside a window overlooking the water'},
+  {id:'3510', filename:'guitar-window', caption:'Playing guitar', alt:'Kathleen wearing a long white skirt and playing guitar beside a window overlooking the water'},
   {id:'2754', caption:'A nature-inspired jewelry holder', alt:'A hand-built ceramic cactus with a glossy green glaze'},
-  {id:'4670', caption:'Out for a run in Palo Alto!', alt:'Running along a winding paved trail through open grassland', landscape:true},
+  {id:'4670', filename:'running-palo-alto', caption:'Out for a run in Palo Alto!', alt:'Kathleen running on a paved trail through grassy hills beneath a cloudy sky', landscape:true},
   {id:'5303', caption:'Exploring Europe through my camera', alt:'Photographing a river and the city beyond it from above', landscape:true},
   {id:'20260725_202443_CB332D', filename:'20260725_202443_CB332D', caption:'My friends', alt:'Five friends sitting together on an outdoor sofa'},
   {id:'1691', caption:'Hiking in Taiwan', alt:'Kathleen on a shaded staircase winding through dense green woods'},
