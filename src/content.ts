@@ -7,10 +7,11 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/kathleen-carrasco/',
   github: 'https://github.com/kathleenscarrasco',
   about: [
-    'I grew up in Pasadena, Palo Alto, Princeton, Paris, and Evanston. Every move meant being the new kid again. I got comfortable asking questions, making friends, and seeing familiar things from a different perspective. I speak English and French fluently.',
-    'My friends and I were talking about how nice it would be to see each other’s closets and remember who borrowed what. That conversation turned into Amario. I got to spend time thinking about clothes and figuring out what happens when two people ask for the same dress.',
-    'That’s what I like about building a product. An idea can start in a conversation with friends, and I get to see how far I can take it. It’s also what draws me to entrepreneurship.',
-    'Away from my laptop, I play guitar, make ceramics, travel, and snowboard. I also love a long run. I finished the Champaign Half Marathon!'
+    "I've always been someone who has a lot of different interests, and I think that's a big part of why I love technology. It gives me the opportunity to combine the things I'm curious about and actually create something out of them.",
+    "I grew up between Pasadena, Palo Alto, Princeton, Paris, and Evanston. Moving around so much introduced me to different people, cultures, and ways of thinking, and made me excited about how much there is to learn and experience.",
+    "Outside of computer science, I love fashion, ceramics, playing guitar, running, snowboarding, traveling, and spending time with my friends. I also recently ran the Champaign Half Marathon!",
+    "A lot of my favorite projects come from my own life. Amario, for example, started with a conversation between my friends about how much easier it would be if we could see each other's closets and keep track of the clothes we borrow.",
+    "I love taking little ideas like that and seeing how far I can take them."
   ],
   education: 'B.S. in Computer Science · James Scholar · Expected May 2028',
   school: 'University of Illinois Urbana-Champaign'
