@@ -27,7 +27,7 @@ function Hero() {
       <h1>{me.first} <i>{me.last}</i></h1>
     </div>
     <p><em>{me.headline}</em>{me.intro}</p>
-    <div className="links"><a className="button" href={me.resume} target="_blank" rel="noopener noreferrer" aria-label="Résumé (PDF, opens in a new tab)">Résumé <Arrow down/></a><Socials/></div>
+    <div className="links"><Socials/></div>
     <a className="scroll" href="#work">Selected work <Arrow down/></a>
   </header>
 }

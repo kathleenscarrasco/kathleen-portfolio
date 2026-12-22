@@ -2,7 +2,6 @@ export const profile = {
   first: 'Kathleen', last: 'Carrasco',
   headline: 'Somewhere between code and design.',
   intro: 'I study computer science at the University of Illinois Urbana-Champaign. I’m interested in software engineering, AI, and product design, especially when I can build something my friends would use.',
-  resume: '/Kathleen_Carrasco_Resume.pdf',
   email: 'kathleen.s.carrasco@gmail.com',
   linkedin: 'https://www.linkedin.com/in/kathleen-carrasco/',
   github: 'https://github.com/kathleenscarrasco',

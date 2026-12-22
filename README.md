@@ -22,9 +22,9 @@ Open the local URL printed by Vite. Run `npm run typecheck` for a quick check or
 - Edit profile links, project details, and experience in `src/content.ts`.
 - Section components live in `src/main.tsx`. Typography, colors, spacing, and responsive rules live in `src/style.css`.
 - Update search and social metadata in `index.html`.
-- Keep only publication-approved assets in `public/`. Use descriptive alt text for project screenshots and a phone-free PDF for the résumé.
+- Keep only publication-approved assets in `public/`. Use descriptive alt text for project screenshots. Keep the résumé private.
 
-Check mobile and desktop layouts, keyboard navigation, PDF links, and expanded project descriptions before release.
+Check mobile and desktop layouts, keyboard navigation, external links, and expanded project descriptions before release.
 
 ## Netlify
 
