@@ -84,7 +84,7 @@ function Work() {
 function Photograph({photo, portrait=false}:{photo:Photo; portrait?:boolean}) {
   const base=(photo.localPreview?'/photo-preview/':'/photos/')+(photo.filename ?? 'IMG_'+photo.id)
   const width=photo.id==='7473'?1200:800
-  return <figure>
+  return <figure className={photo.contain?'uncropped':undefined}>
     <img src={base+'-400.webp'} srcSet={base+'-400.webp 400w, '+base+'-'+width+'.webp '+width+'w'}
       sizes={portrait?'(max-width:760px) 80vw, (max-width:1400px) 39vw, 540px':photo.landscape?'(max-width:760px) 90vw, 44vw':'(max-width:760px) 45vw, (max-width:1400px) 23vw, 330px'}
       width={width} height={Math.round(width*(photo.heightRatio ?? (photo.landscape?3/4:4/3)))}
@@ -109,7 +109,11 @@ function About() {
     </div>}
     {journal.length>0 && <details className="journal">
       <summary>More from my camera roll</summary>
-      <div>{journal.map(photo=><Photograph key={photo.id} photo={photo}/>)}</div>
+      <div className="journal-rows">
+        {journal.map((row,index)=>row.length>0 && <div className={index===1?'journal-row landscape-row':'journal-row portrait-row'} key={index}>
+          {row.map(photo=><Photograph key={photo.id} photo={photo}/>)}
+        </div>)}
+      </div>
     </details>}
   </section>
 }

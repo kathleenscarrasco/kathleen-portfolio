@@ -89,7 +89,7 @@ export const toolkit = [
 ]
 
 // Approved publication assets in public/photos.
-export type Photo = { id: string; caption?: string; alt: string; landscape?: boolean; localPreview?: boolean; heightRatio?: number; filename?: string }
+export type Photo = { id: string; caption?: string; alt: string; landscape?: boolean; localPreview?: boolean; heightRatio?: number; filename?: string; contain?: boolean }
 export const photos: Photo[] = [
   {id:'7473', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
   {id:'3510', caption:'Playing guitar', alt:'Playing acoustic guitar beside a window overlooking the water'},
@@ -100,15 +100,26 @@ export const photos: Photo[] = [
   {id:'1691', caption:'Hiking in Taiwan', alt:'Kathleen on a shaded staircase winding through dense green woods'},
 ]
 
-export const journal: Photo[] = [
-  {id:'0648', caption:'Winter run', alt:'An orange horizon beyond a snow-covered path'},
-  {id:'5248', caption:'Middle stages of my teapot', alt:'A lidded ceramic vessel with a carved wave pattern', landscape:true},
-  ...(import.meta.env.DEV ? [{id:'2304', caption:'Snowboarding', alt:'Two friends posing on a snowy slope with their snowboards', localPreview:true}] : []),
-  {id:'7347', caption:'Waterfall hike', alt:'Water falling over layered rock in a green ravine'},
-  ...(import.meta.env.DEV ? [
-    {id:'3060', caption:'Cooking with my family', alt:'Hands shaping and filling dough around a kitchen table', landscape:true, localPreview:true},
-    {id:'4909', caption:'Christmas shopping in Paris', alt:'Four friends standing in front of a decorated Christmas tree', localPreview:true},
-    {id:'4591', caption:"AKPsi Rush Team, Spring '26", alt:'Four recruitment team members in suits in front of a presentation screen', localPreview:true, heightRatio:1.5},
-    {id:'0163', caption:'Puerto Rico with friends', alt:'Four friends sitting on a wall outside a building in Puerto Rico', localPreview:true, heightRatio:1.125},
-  ] : []),
+export const journal: Photo[][] = [
+  [
+    {id:'0648', caption:'Winter run', alt:'An orange horizon beyond a snow-covered path'},
+    ...(import.meta.env.DEV ? [
+      {id:'0163', caption:'Puerto Rico with friends', alt:'Four friends sitting on a wall outside a building in Puerto Rico', localPreview:true},
+      {id:'7222', caption:'Not for Radio at Lollapalooza', alt:'Musicians performing beneath blue lights and a glowing round stage backdrop', localPreview:true},
+      {id:'fermi-cubs', filename:'fermi-cubs', caption:'Fermi Strategies at a Cubs game', alt:'The Fermi Strategies team sitting together in the baseball stadium', localPreview:true, contain:true, heightRatio:1425/1206},
+    ] : []),
+  ],
+  [
+    ...(import.meta.env.DEV ? [{id:'4264', caption:'My robotics team', alt:'Team members posing together in a robotics workshop', landscape:true, localPreview:true}] : []),
+    {id:'5248', caption:'Making a teapot', alt:'A lidded ceramic vessel with a carved wave pattern', landscape:true},
+    ...(import.meta.env.DEV ? [{id:'3060', caption:'Cooking with my family', alt:'Hands shaping and filling dough around a kitchen table', landscape:true, localPreview:true}] : []),
+  ],
+  [
+    ...(import.meta.env.DEV ? [{id:'4909', caption:'Christmas shopping in Paris', alt:'Four friends standing in front of a decorated Christmas tree', localPreview:true}] : []),
+    {id:'7347', caption:'Waterfall hike', alt:'Water falling over layered rock in a green ravine'},
+    ...(import.meta.env.DEV ? [
+      {id:'4591', caption:'AKPsi Rush Team', alt:'Four recruitment team members in suits in front of a presentation screen', localPreview:true},
+      {id:'2304', caption:'Snowboarding', alt:'Two friends posing on a snowy slope with their snowboards', localPreview:true},
+    ] : []),
+  ],
 ]
