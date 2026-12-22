@@ -89,14 +89,14 @@ export const toolkit = [
 ]
 
 // Approved publication assets in public/photos.
-export type Photo = { id: string; caption?: string; alt: string; landscape?: boolean; localPreview?: boolean; heightRatio?: number; filename?: string; contain?: boolean }
+export type Photo = { id: string; caption?: string; alt: string; landscape?: boolean; localPreview?: boolean; heightRatio?: number; filename?: string }
 export const photos: Photo[] = [
   {id:'7473', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
   {id:'3510', caption:'Playing guitar', alt:'Playing acoustic guitar beside a window overlooking the water'},
   {id:'2754', caption:'A nature-inspired jewelry holder', alt:'A hand-built ceramic cactus with a glossy green glaze'},
   {id:'4670', caption:'Out for a run in Palo Alto!', alt:'Running along a winding paved trail through open grassland', landscape:true},
   {id:'5303', caption:'Exploring Europe through my camera', alt:'Photographing a river and the city beyond it from above', landscape:true},
-  ...(import.meta.env.DEV ? [{id:'20260725_202443_CB332D', filename:'20260725_202443_CB332D', caption:'My friends', alt:'Five friends sitting together on an outdoor sofa', localPreview:true, heightRatio:1.25}] : []),
+  ...(import.meta.env.DEV ? [{id:'20260725_202443_CB332D', filename:'20260725_202443_CB332D', caption:'My friends', alt:'Five friends sitting together on an outdoor sofa', localPreview:true}] : []),
   {id:'1691', caption:'Hiking in Taiwan', alt:'Kathleen on a shaded staircase winding through dense green woods'},
 ]
 
@@ -106,7 +106,7 @@ export const journal: Photo[][] = [
     ...(import.meta.env.DEV ? [
       {id:'0163', caption:'Puerto Rico with friends', alt:'Four friends sitting on a wall outside a building in Puerto Rico', localPreview:true},
       {id:'7222', caption:'Not for Radio at Lollapalooza', alt:'Musicians performing beneath blue lights and a glowing round stage backdrop', localPreview:true},
-      {id:'fermi-cubs', filename:'fermi-cubs', caption:'Fermi Strategies at a Cubs game', alt:'The Fermi Strategies team sitting together in the baseball stadium', localPreview:true, contain:true, heightRatio:1425/1206},
+      {id:'fermi-cubs', filename:'fermi-cubs', caption:'Fermi Strategies at a Cubs game', alt:'The Fermi Strategies team sitting together in the baseball stadium', localPreview:true},
     ] : []),
   ],
   [
