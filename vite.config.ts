@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   server: {
     fs: {
-      deny: ['.env', '.env.*', '*.{crt,pem,key}', '**/.git/**', '**/portfolio pics/**', '**/.local-only/**', '**/photo-preview/**', '**/kathleen-portfolio/Kathleen_Carrasco_Resume.pdf'],
+      deny: ['.env', '.env.*', '*.{crt,pem,key}', '**/.git/**', '**/portfolio pics/**', '**/.local-only/**', '**/kathleen-portfolio/Kathleen_Carrasco_Resume.pdf'],
     },
   },
 })

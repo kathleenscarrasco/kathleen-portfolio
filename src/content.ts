@@ -1,7 +1,7 @@
 export const profile = {
   first: 'Kathleen', last: 'Carrasco',
   headline: 'Curious about a little bit of everything.',
-  intro: 'I study computer science at the University of Illinois Urbana-Champaign. I’m drawn to software engineering, AI, and product design, especially when I can build something my friends would use.',
+  intro: 'I study computer science at the University of Illinois Urbana-Champaign. I’m interested in software engineering, AI, and product design, especially when I can build something my friends would use.',
   resume: '/Kathleen_Carrasco_Resume.pdf',
   email: 'kathleen.s.carrasco@gmail.com',
   linkedin: 'https://www.linkedin.com/in/kathleen-carrasco/',
@@ -69,8 +69,8 @@ export const projects: Project[] = [
 
 export const experience = [
   ['Jun – Aug 2026','Fermi Strategies','Product & Technology Strategy Intern','I worked with clients to turn their day-to-day processes into web apps, tested them with users, and refined AI prompts and error handling. In an audit of 81 municipal records, I excluded eight non-permits and flagged 35 records for follow-up.'],
-  ['Jan 2025 – May 2026','Product Space, University of Illinois','Project Manager / Fellow','Selected as one of 25 fellows from over 400 applicants, I led product discovery with startups and translated interviews into feature priorities.'],
-  ['Jun – Aug 2025','Vouch Vault','Product Management Intern','I compared competing products and researched what people needed from their first session. I proposed a gamified onboarding flow and ways to measure signup completion and early retention.'],
+  ['Jan 2025 – May 2026','Product Space, University of Illinois','Project Manager / Fellow','Selected as one of 25 fellows from over 400 applicants, I led user research with startup teams and helped decide which features to prioritize.'],
+  ['Jun – Aug 2025','Vouch Vault','Product Management Intern','I compared competing products and researched what people needed from their first session. I proposed adding game-like elements to onboarding and ways to track signup completion and early retention.'],
   ['Aug 2023 – Jun 2024','FORA','Volunteer Coordinator & Program Management Intern','I coordinated recruitment, training, and onboarding for over 100 tutors supporting a network of more than 4,000 high school students.'],
   ['Nov 2022 – Dec 2023','Northwestern University','Complex Systems Research Assistant','I built Python data pipelines at the Institute on Complex Systems to study patterns in social relationships.']
 ]
@@ -89,19 +89,20 @@ export const toolkit = [
 ]
 
 // Approved publication assets in public/photos.
-export type Photo = { id: string; caption: string; alt: string; landscape?: boolean }
+export type Photo = { id: string; caption: string; alt: string; landscape?: boolean; localPreview?: boolean; square?: boolean; filename?: string }
 export const photos: Photo[] = [
-  {id:'7473', caption:'Personal style', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
-  {id:'3510', caption:'Guitar by the window', alt:'Playing acoustic guitar beside a window overlooking the water'},
-  {id:'2754', caption:'Glaze and clay', alt:'A hand-built ceramic cactus with a glossy green glaze'},
-  {id:'4670', caption:'Long runs', alt:'Running along a winding paved trail through open grassland', landscape:true},
-  {id:'5303', caption:'Through my lens', alt:'Photographing a river and the city beyond it from above', landscape:true},
-  {id:'1691', caption:'Off the beaten path', alt:'Kathleen on a shaded staircase winding through dense green woods'},
+  {id:'7473', caption:'Just me', alt:'Kathleen in a patterned jacket and cream trousers on stone steps'},
+  {id:'3510', caption:'Playing guitar', alt:'Playing acoustic guitar beside a window overlooking the water'},
+  {id:'2754', caption:'A nature-inspired jewelry holder', alt:'A hand-built ceramic cactus with a glossy green glaze'},
+  {id:'4670', caption:'Out for a run in Palo Alto!', alt:'Running along a winding paved trail through open grassland', landscape:true},
+  {id:'5303', caption:'Exploring Europe through my camera', alt:'Photographing a river and the city beyond it from above', landscape:true},
+  {id:'1691', caption:'Hiking in Taiwan', alt:'Kathleen on a shaded staircase winding through dense green woods'},
+  ...(import.meta.env.DEV ? [{id:'20260725_202443_CB332D', filename:'20260725_202443_CB332D', caption:'My friends', alt:'Five friends sitting together on an outdoor sofa', localPreview:true, square:true}] : []),
 ]
 
 export const journal: Photo[] = [
-  {id:'0648', caption:'Last light', alt:'An orange horizon beyond a snow-covered path'},
-  {id:'5248', caption:'In the studio', alt:'A lidded ceramic vessel with a carved wave pattern', landscape:true},
-  {id:'5994', caption:'A little wind', alt:'A kite high above the turquoise sea'},
-  {id:'7347', caption:'Waterfall walk', alt:'Water falling over layered rock in a green ravine'},
+  {id:'0648', caption:'Winter run', alt:'An orange horizon beyond a snow-covered path'},
+  {id:'5248', caption:'Middle stages of my teapot', alt:'A lidded ceramic vessel with a carved wave pattern', landscape:true},
+  ...(import.meta.env.DEV ? [{id:'2304', caption:'Snowboarding', alt:'Two friends posing on a snowy slope with their snowboards', localPreview:true}] : []),
+  {id:'7347', caption:'Waterfall hike', alt:'Water falling over layered rock in a green ravine'},
 ]

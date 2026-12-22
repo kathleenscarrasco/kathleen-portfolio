@@ -118,6 +118,9 @@ dt{font:24px/1.1 var(--display);margin-bottom:10px}
 .album figure:nth-child(3){grid-column:7/13;margin-top:8%}
 .album figure:nth-child(4){grid-column:2/8;margin-top:5%}
 .album figure:nth-child(5){grid-column:9/12}
+.album:has(figure:nth-child(6)) figure:nth-child(4){grid-column:2/7}
+.album:has(figure:nth-child(6)) figure:nth-child(5){grid-column:7/10}
+.album figure:nth-child(6){grid-column:10/13;margin-top:10%}
 .journal summary{font:32px/1.2 var(--display);padding:24px 0}
 .journal>div{grid-template-columns:repeat(4,1fr);margin-top:12px}
 @media(max-width:980px){
@@ -148,6 +151,9 @@ footer .links{margin-top:36px}
   .album figure:nth-child(n){grid-column:auto;margin:0}
   .album figure:nth-child(2){margin-top:15%}
   .album figure:nth-child(3){grid-column:1/-1}
+  .album:has(figure:nth-child(6)) figure:nth-child(4){grid-column:1/-1}
+  .album:has(figure:nth-child(6)) figure:nth-child(5){grid-column:auto}
+  .album figure:nth-child(6){grid-column:auto;margin:0}
   .toolkit dl{gap:22px 15px;font-size:15px}
   .toolkit dl div:last-child{grid-column:1/-1}
   figcaption{font-size:16px}
