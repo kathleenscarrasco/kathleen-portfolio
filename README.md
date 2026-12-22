@@ -1,6 +1,6 @@
 # Kathleen Carrasco
 
-[View my portfolio](https://kathleen-carrasco.netlify.app)
+[View my portfolio](https://kathleencarrasco.com)
 
 My portfolio brings together software engineering, AI, product development, and computational network science projects from my time at the University of Illinois Urbana-Champaign and beyond.
 
@@ -24,7 +24,7 @@ Open the local URL printed by Vite. Run `npm run typecheck` for a quick check or
 - Update search and social metadata in `index.html`.
 - Keep only publication-approved assets in `public/`. Use descriptive alt text for project screenshots and a phone-free PDF for the résumé.
 
-Check mobile and desktop layouts, keyboard navigation, download links, and expanded project descriptions before release.
+Check mobile and desktop layouts, keyboard navigation, PDF links, and expanded project descriptions before release.
 
 ## Netlify
 

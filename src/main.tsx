@@ -27,7 +27,7 @@ function Hero() {
       <h1>{me.first} <i>{me.last}</i></h1>
     </div>
     <p><em>{me.headline}</em>{me.intro}</p>
-    <div className="links"><a className="button" href={me.resume} download>Résumé <Arrow down/></a><Socials/></div>
+    <div className="links"><a className="button" href={me.resume} target="_blank" rel="noopener noreferrer" aria-label="Résumé (PDF, opens in a new tab)">Résumé <Arrow down/></a><Socials/></div>
     <a className="scroll" href="#work">Selected work <Arrow down/></a>
   </header>
 }
@@ -82,7 +82,7 @@ function Work() {
 }
 
 function Photograph({photo, portrait=false}:{photo:Photo; portrait?:boolean}) {
-  const base=(photo.localPreview?'/photo-preview/':'/photos/')+(photo.filename ?? 'IMG_'+photo.id)
+  const base='/photos/'+(photo.filename ?? 'IMG_'+photo.id)
   const width=photo.id==='7473'?1200:800
   return <figure>
     <img src={base+'-400.webp'} srcSet={base+'-400.webp 400w, '+base+'-'+width+'.webp '+width+'w'}
