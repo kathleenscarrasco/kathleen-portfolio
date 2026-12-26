@@ -13,6 +13,7 @@ coverage/
 !.env.example
 .local-only/
 /Kathleen_Carrasco_Resume.pdf
+/Kathleen_Carrasco_Portfolio.pdf
 *.pem
 *.key
 .DS_Store

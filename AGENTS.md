@@ -18,4 +18,4 @@ Static React + TypeScript + Vite. Use Node 22.12+ and npm ci. Run npm run dev lo
 
 ## Photo review
 
-Keep originals in ignored `portfolio pics/`. Use metadata-free WebP pairs in ignored `photo-preview/` for local review only, named IMG_####-400.webp and IMG_####-800.webp (1200 for the lead portrait). Preserve 3:4 or 4:3 framing. No group shots without consent. Before publication, explicitly approve each image, move only cleared derivatives to public/photos and update the development-only image references in src/content.ts and src/main.tsx.
+Keep originals in ignored `portfolio pics/`. Use metadata-free WebP pairs in ignored `photo-preview/` for local review only, named IMG_####-400.webp and IMG_####-800.webp (1200 for the lead portrait). Preserve 3:4 or 4:3 framing. No group shots without consent. The gallery in public/photos is live. Kathleen must explicitly approve each new or replacement image before publication. Then copy only its cleared derivatives to public/photos and update the photo entries in src/content.ts, plus src/main.tsx if the lead portrait or layout changes.
