@@ -27,7 +27,7 @@ export const projects: Project[] = [
     art:'/work/amario.svg', name:'Amario', category:'Fashion tech', year:'2026',
     problem:'My friends and I wanted to browse each other’s closets without losing track of who had borrowed what.',
     contribution:'I built a private clothing library for friends. You can browse a closet, request an item, and track it through its return. I added real-time updates and conflict checks for overlapping requests.',
-    impact:'Code splitting helped cut the initial JavaScript download by 9%, from 188.6 to 171.7 KB compressed. All 56 automated tests passed in that optimization round.',
+    impact:'Code splitting helped cut the initial JavaScript download by 9%, from 188.6 to 171.7 KB compressed. I checked the changes with 98 passing automated tests.',
     detail:'Sharing a closet meant deciding who could see each item. I used Supabase authentication and PostgreSQL row-level security to enforce access in the database. I also optimized image delivery and loaded images on demand.',
     tech:['React','TypeScript','Supabase','PostgreSQL'],
     url:'https://amario-private-beta-preview.netlify.app/', linkLabel:'View Amario (private beta testing)'
@@ -36,15 +36,15 @@ export const projects: Project[] = [
     art:'/work/photo.svg', name:'FotoFairy', category:'AI photo curation', year:'2026',
     problem:'Picking a handful of photos gets harder when a camera roll is full of near-duplicates.',
     contribution:'I built a pipeline that checks blur, exposure, and duplicates locally, then uses Gemini to group and rank the remaining photos.',
-    impact:'The result is a downloadable collection with a suggested cover and captions.',
+    impact:'It curates a 100-photo collection in 2–5 minutes, compared with an estimated 30 minutes by hand. The result is a downloadable set with a suggested cover and captions.',
     detail:'I kept the quality checks on the device and ran Gemini requests on the server. To control API traffic, I processed 10–20 photos at a time with up to three batches running concurrently. I also developed shared logic for the Expo mobile app.',
     tech:['React','TypeScript','Gemini API','Supabase','Expo'], url:'https://fotofairy.com',
   },
   {
     art:'/work/permit.svg', name:'Chicago Garage Sale Permit Platform', category:'Civic technology', year:'2026',
     problem:'Chicago’s 39th Ward needed a way for residents to apply online and staff to review permits securely.',
-    contribution:'I built a guided application and a staff review portal with role-based access, automated emails, and PDF permits.',
-    impact:'Applications and approvals now share one system serving a ward of about 50,000 residents.',
+    contribution:'At Fermi Strategies, I built a guided application and a staff review portal with role-based access, automated emails, and PDF permits.',
+    impact:'Estimated processing time fell from 60 minutes to 5, with five fewer manual steps for staff. The system serves a ward of about 50,000 residents.',
     detail:'Residents enter sale details and check eligibility before submitting. Staff have separate permissions to review a request and approve it. Email updates and PDF generation connect those steps without requiring residents to access staff tools.',
     tech:['React','Supabase','SQL'], url:'https://permit.aldermannugent.com'
   },
@@ -58,7 +58,7 @@ export const projects: Project[] = [
   },
   {
     art:'/work/recruitment.svg', name:'Alpha Kappa Psi', category:'Recruitment automation', year:'2026',
-    problem:'With more than 1,000 applicants, how do reviewers catch missing evaluations?',
+    problem:'With more than 1,000 applicants and 120 evaluators, how do you catch missing evaluations?',
     contribution:'As Recruitment Technology Chair, I linked intake forms to a candidate directory and automated validation and score totals.',
     impact:'Reviewers can see which scores are missing before they record a decision.',
     detail:'I connected Google Sheets, Apps Script, and Firebase. I kept score aggregation and missing-score checks separate so reviewers could see whether an evaluation was complete alongside the total.',
@@ -67,10 +67,10 @@ export const projects: Project[] = [
 ]
 
 export const experience = [
-  ['Jun – Aug 2026','Fermi Strategies','Product & Technology Strategy Intern','I worked with clients to turn their day-to-day processes into web apps, tested them with users, and refined AI prompts and error handling. In an audit of 81 municipal records, I excluded eight non-permits and flagged 35 records for follow-up.'],
+  ['Jun – Dec 2026','Fermi Strategies','Product & Technology Strategy Intern','I turned open-ended client requirements into full-stack web apps, including a permit platform for Chicago’s 39th Ward. I also ran user acceptance testing, quality assurance, and product demos with clients.'],
   ['Jan 2025 – May 2026','Product Space, University of Illinois','Project Manager / Fellow','Selected as one of 25 fellows from over 400 applicants, I led user research with startup teams and helped decide which features to prioritize.'],
   ['Jun – Aug 2025','Vouch Vault','Product Management Intern','I compared competing products and researched what people needed from their first session. I proposed adding game-like elements to onboarding and ways to track signup completion and early retention.'],
-  ['Aug 2023 – Jun 2024','FORA','Volunteer Coordinator & Program Management Intern','I coordinated recruitment, training, and onboarding for over 100 tutors supporting a network of more than 4,000 high school students.'],
+  ['Aug 2023 – Jun 2024','FORA','Volunteer Coordinator & Program Management Intern','I helped grow the volunteer tutor network from 60 to more than 100 through outreach to a network of over 4,000 high school students.'],
   ['Nov 2022 – Dec 2023','Northwestern University','Complex Systems Research Assistant','I built Python data pipelines at the Institute on Complex Systems to study patterns in social relationships.']
 ]
 export const leadership = [
@@ -81,9 +81,9 @@ export const leadership = [
 
 export const toolkit = [
   ['Languages', 'Python, TypeScript, JavaScript, C++, SQL'],
-  ['Web & mobile', 'React, React Native, Expo, Node.js, Express'],
-  ['Data', 'PostgreSQL, Supabase, Firebase, MySQL'],
-  ['AI & analysis', 'Gemini API, multimodal AI, NumPy, pandas, Matplotlib'],
+  ['Web & mobile', 'React, React Native, Expo, Node.js, Express, Flask'],
+  ['Data', 'PostgreSQL, Supabase, Firebase, MySQL, SQLite'],
+  ['AI & analysis', 'Gemini API, OpenAI Embeddings, multimodal AI, PyTorch, NumPy, pandas, Matplotlib'],
   ['Product', 'Figma, user research, roadmapping, user acceptance testing'],
 ]
 
