@@ -63,6 +63,14 @@ export const projects: Project[] = [
     impact:'Reviewers can see which scores are missing before they record a decision.',
     detail:'I connected Google Sheets, Apps Script, and Firebase. I kept score aggregation and missing-score checks separate so reviewers could see whether an evaluation was complete alongside the total.',
     tech:['Google Apps Script','Firebase','Google Sheets']
+  },
+  {
+    art:'/work/byte.svg', name:'Byte', category:'Image-to-recipe generator', year:'2025',
+    problem:'Your pantry is full and you still have no idea what to cook. Where do you start?',
+    contribution:'With four teammates, I helped build a web app that recognizes food in a photo and recommends recipes.',
+    impact:'You upload a photo, check the ingredients it found, and pick from the suggested recipes.',
+    detail:'We trained an image classifier and connected it to a recipe recommender through Flask. Accuracy was the hard part. The model did much better on its training photos than on new ones, so we used early stopping to keep the best version.',
+    tech:['Python','PyTorch','TensorFlow','Flask','SQLite']
   }
 ]
 
